@@ -79,3 +79,10 @@
 
 - **Minimal Impact**  
   Only touch what is necessary. Avoid introducing regressions.
+
+  # project guidelines
+  ## Coding standards
+  - Follow java coding standards
+  - Use meaningfull variables
+  -write cleas and reusable code
+
